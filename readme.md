@@ -26,25 +26,6 @@ building cloud infra that scales, breaks less, costs less.
 <tr>
 <td valign="top" width="50%">
 
-**building rn**
-[`My-Portfolio`](https://github.com/Chiranthpoojari/My-Portfolio) — devops portfolio, react + tailwind
-
-
-**learning**
-kubernetes, advanced terraform modules
-
-**stack**
-aws · terraform · docker · k8s · ci/cd
-
-**reach me**
-[linkedin →](https://www.linkedin.com/in/chiranth-bj/)
-
-**my resume**
-[`My-resume`](resume/Resume.pdf)
-
-</td>
-<td valign="top" width="50%">
-
 ```yaml
 role: devops engineer
 focus:
